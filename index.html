@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minikoparka 3,5t – Wiercenie, Wykopy, Usługi Agro-Techniczne | Machów</title>
+    <meta name="description" content="Profesjonalne usługi minikoparką 3,5t w Machowie i okolicach (powiat opolski). Wykopy, precyzyjne wiercenie otworów, konstrukcje sadownicze i chmielowe. Zadzwoń: 791 271 539.">
+    <style>
+        :root {
+            --bg-dark: #141414;
+            --bg-card: #1f1f1f;
+            --accent: #f5b301;
+            --accent-hover: #ffca2c;
+            --text-main: #f4f4f4;
+            --text-muted: #b0b0b0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+        header {
+            background-color: #0d0d0d;
+            border-bottom: 2px solid var(--accent);
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            color: #fff;
+        }
+        .logo span {
+            color: var(--accent);
+        }
+        .btn-call {
+            background-color: var(--accent);
+            color: #111;
+            text-decoration: none;
+            font-weight: 800;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: 0.2s;
+            display: inline-block;
+        }
+        .btn-call:hover {
+            background-color: var(--accent-hover);
+            transform: scale(1.03);
+        }
+        .hero {
+            background: linear-gradient(rgba(12, 12, 12, 0.55), rgba(12, 12, 12, 0.80)), url('./baner.jpg') center/cover no-repeat;
+            padding: 100px 20px;
+            text-align: center;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .hero h1 {
+            font-size: 2.35rem;
+            max-width: 850px;
+            margin: 0 auto 15px;
+            line-height: 1.2;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.85);
+        }
+        .hero h1 span {
+            color: var(--accent);
+        }
+        .hero p {
+            font-size: 1.15rem;
+            color: #efefef;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.9);
+        }
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn-secondary {
+            border: 2px solid var(--accent);
+            background-color: rgba(15, 15, 15, 0.75);
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 700;
+            padding: 10px 22px;
+            border-radius: 6px;
+            transition: 0.2s;
+        }
+        .btn-secondary:hover {
+            background-color: var(--accent);
+            color: #111;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: var(--bg-card);
+            padding: 28px;
+            border-radius: 10px;
+            border-top: 4px solid var(--accent);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+        }
+        .card h3 {
+            color: var(--accent);
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+        }
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+        }
+        .about-box {
+            background-color: var(--bg-card);
+            padding: 35px;
+            border-radius: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+        .about-text {
+            flex: 1 1 500px;
+        }
+        .about-text h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--accent);
+        }
+        .about-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+        .about-list li {
+            margin-bottom: 10px;
+            padding-left: 24px;
+            position: relative;
+        }
+        .about-list li::before {
+            content: "✔";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item {
+            background-color: var(--bg-card);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+            display: flex;
+            flex-direction: column;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+        .gallery-caption {
+            padding: 15px;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            text-align: center;
+            margin-top: auto;
+        }
+        .contact-section {
+            background-color: #0d0d0d;
+            border-top: 2px solid var(--accent);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            align-items: center;
+        }
+        .contact-info div {
+            margin-bottom: 20px;
+        }
+        .contact-label {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .contact-value {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #fff;
+        }
+        .contact-value a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .map-box iframe {
+            width: 100%;
+            height: 280px;
+            border: 0;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #080808;
+            color: #666;
+            font-size: 0.85rem;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.75rem; }
+            .logo { font-size: 1.05rem; }
+            .btn-call { padding: 8px 14px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">MINIKOPARKA <span>3,5T</span> MACHÓW</div>
+    <a href="tel:+48791271539" class="btn-call">📞 791 271 539</a>
+</header>
+
+<section class="hero">
+    <h1>Profesjonalne Usługi <span>Minikoparką 3,5t</span>, Wiercenie i Roboty Ziemne</h1>
+    <p>Duża siła uciągu i precyzja pracy w miejscach niedostępnych dla ciężkiego sprzętu. Działamy w Machowie, powiecie opolskim oraz okolicznych gminach.</p>
+    <div class="hero-buttons">
+        <a href="tel:+48791271539" class="btn-call" style="font-size: 1.15rem; padding: 14px 28px;">Zadzwoń i zamów termin: 791 271 539</a>
+        <a href="#oferta" class="btn-secondary">Zobacz pełną ofertę</a>
+    </div>
+</section>
+
+<section id="oferta" class="container">
+    <h2>Zakres Naszych Usług</h2>
+    <p class="section-subtitle">Kompleksowe wsparcie dla klientów indywidualnych, rolników, sadowników oraz firm</p>
+    
+    <div class="services-grid">
+        <div class="card">
+            <h3>Wykopy i Roboty Ziemne</h3>
+            <p>Wykopy pod fundamenty, ogrodzenia, przyłącza wodno-kanalizacyjne, elektryczne i gazowe, drenaże, odwodnienia oraz korytowanie i niwelacja terenu.</p>
+        </div>
+        <div class="card">
+            <h3>Precyzyjne Wiercenie</h3>
+            <p>Wiercenie otworów wiertnicą hydrauliczną pod słupki ogrodzeniowe, fundamenty punktowe, nasadzenia oraz konstrukcje wsporcze.</p>
+        </div>
+        <div class="card">
+            <h3>Konstrukcje Sadownicze i Chmielowe</h3>
+            <p>Specjalistyczne prace agro-techniczne w sadach i na plantacjach chmielu – wiercenie otworów oraz stawianie i montaż słupów.</p>
+        </div>
+        <div class="card">
+            <h3>Usługi Terenowe 3,5t</h3>
+            <p>Praca cięższą minikoparką o masie 3,5 tony z doświadczonym operatorem – wysoka wydajność nawet w trudnym gruncie i wąskich przejazdach.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" style="padding-top: 0;">
+    <div class="about-box">
+        <div class="about-text">
+            <h3>Dlaczego warto wybrać minikoparkę 3,5 tony?</h3>
+            <p>Standardowe koparko-ładowarki często nie mieszczą się w wąskich wjazdach, sadach czy na zagospodarowanych działkach, a najmniejsze koparki bywają za słabe na twardy grunt. Maszyna o masie 3,5 tony to złoty środek.</p>
+            <ul class="about-list">
+                <li><strong>Większa siła i głębokość kopania</strong> niż w małych koparkach 1,5–2t.</li>
+                <li><strong>Kompaktowe wymiary</strong> – bez problemu wjeżdża w rzędy sadownicze, chmielniki i na ciasne posesje.</li>
+                <li><strong>Własny transport na miejsce zlecenia</strong> – szybki i sprawny dojazd do klienta.</li>
+                <li><strong>Terminowość i rzetelna wycena</strong> przed rozpoczęciem prac.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="galeria" class="container" style="padding-top: 0;">
+    <h2>Realizacje w Terenie</h2>
+    <p class="section-subtitle">Zobacz nasz sprzęt podczas pracy w terenie</p>
+    
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="./baner.jpg" alt="Prace ziemne minikoparką 3,5t o zachodzie słońca">
+            <div class="gallery-caption">Kompleksowe roboty ziemne i niwelacja terenu</div>
+        </div>
+        <div class="gallery-item">
+            <img src="./transport.webp" alt="Transport minikoparki 3,5t na plantację">
+            <div class="gallery-caption">Sprawny transport sprzętu bezpośrednio na miejsce robót</div>
+        </div>
+        <div class="gallery-item">
+            <img src="./wykop.webp" alt="Głębokie wykopy minikoparką w terenie">
+            <div class="gallery-caption">Głębokie i równe wykopy w każdym terenie</div>
+        </div>
+    </div>
+</section>
+
+<section id="kontakt" class="contact-section">
+    <div class="container">
+        <h2>Kontakt i Obszar Działania</h2>
+        <p class="section-subtitle">Zadzwoń, opisz zakres prac, a przygotujemy szybką wycenę</p>
+        
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div>
+                    <div class="contact-label">Telefon (bezpośredni kontakt)</div>
+                    <div class="contact-value"><a href="tel:+48791271539">791 271 539</a></div>
+                </div>
+                <div>
+                    <div class="contact-label">Baza sprzętu / Adres</div>
+                    <div class="contact-value">Machów 14a, 24-313 Machów</div>
+                    <p style="color: var(--text-muted); margin-top: 5px;">Powiat opolski oraz okoliczne miejscowości (m.in. Opole Lubelskie, Wilków, Kazimierz Dolny, Puławy, Józefów nad Wisłą).</p>
+                </div>
+                <a href="tel:+48791271539" class="btn-call" style="font-size: 1.1rem; padding: 14px 28px;">📞 Zadzwoń teraz</a>
+            </div>
+            
+            <div class="map-box">
+                <iframe 
+                    src="https://maps.google.com/maps?q=Mach%C3%B3w%2014a,%2024-313%20Mach%C3%B3w&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Minikoparka 3,5t – Wiercenie, Wykopy, Usługi Agro-Techniczne | Machów 14a
+</footer>
+
+</body>
+</html>
